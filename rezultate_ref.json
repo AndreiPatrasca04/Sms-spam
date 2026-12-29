@@ -1,0 +1,75 @@
+{
+  "model": "TF-IDF + LogisticRegression",
+  "samanta": 0,
+  "dispozitiv": "cpu",
+  "durata_sec": 0.16,
+  "dummy_validare": {
+    "prag": 0.5,
+    "acc": 0.8747,
+    "prec": 0.0,
+    "rec": 0.0,
+    "f1": 0.0,
+    "auc": 0.5,
+    "cm": [
+      [
+        677,
+        0
+      ],
+      [
+        97,
+        0
+      ]
+    ]
+  },
+  "validare_prag_05": {
+    "prag": 0.5,
+    "acc": 0.9574,
+    "prec": 1.0,
+    "rec": 0.6598,
+    "f1": 0.795,
+    "auc": 0.998,
+    "cm": [
+      [
+        677,
+        0
+      ],
+      [
+        33,
+        64
+      ]
+    ]
+  },
+  "validare_prag_optim": {
+    "prag": 0.2,
+    "acc": 0.9884,
+    "prec": 0.94,
+    "rec": 0.9691,
+    "f1": 0.9543,
+    "auc": 0.998,
+    "cm": [
+      [
+        671,
+        6
+      ],
+      [
+        3,
+        94
+      ]
+    ]
+  },
+  "fisier_model": "model_tfidf.joblib",
+  "marime_mb": 0.26,
+  "amprenta_sha256": "4b4f6cc4cce5",
+  "reincarcat_identic": true,
+  "date": {
+    "brute": 5574,
+    "unice": 5160,
+    "conflicte_eliminate": 0,
+    "ant": 3612,
+    "ant_spam": 449,
+    "val": 774,
+    "val_spam": 97,
+    "test_neatins": 774,
+    "test_spam": 96
+  }
+}

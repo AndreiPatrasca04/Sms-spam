@@ -1,0 +1,89 @@
+{
+  "model": "distilbert-base-uncased",
+  "samanta": 0,
+  "dispozitiv": "cuda",
+  "setari": {
+    "epoci": 3,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 128,
+    "weight_decay": 0.01
+  },
+  "epoca_optima": 3,
+  "loss_val_optim": 0.0349,
+  "durata_sec": 110.29,
+  "istoric": [
+    {
+      "epoca": 1,
+      "loss_ant": 0.1145,
+      "loss_val": 0.0403,
+      "f1_val": 0.9479,
+      "auc_val": 0.9987
+    },
+    {
+      "epoca": 2,
+      "loss_ant": 0.029,
+      "loss_val": 0.0414,
+      "f1_val": 0.9588,
+      "auc_val": 0.9992
+    },
+    {
+      "epoca": 3,
+      "loss_ant": 0.0172,
+      "loss_val": 0.0349,
+      "f1_val": 0.9694,
+      "auc_val": 0.9991
+    }
+  ],
+  "validare_prag_05": {
+    "prag": 0.5,
+    "acc": 0.9922,
+    "prec": 0.9596,
+    "rec": 0.9794,
+    "f1": 0.9694,
+    "auc": 0.9991,
+    "cm": [
+      [
+        673,
+        4
+      ],
+      [
+        2,
+        95
+      ]
+    ]
+  },
+  "validare_prag_optim": {
+    "prag": 0.5,
+    "acc": 0.9922,
+    "prec": 0.9596,
+    "rec": 0.9794,
+    "f1": 0.9694,
+    "auc": 0.9991,
+    "cm": [
+      [
+        673,
+        4
+      ],
+      [
+        2,
+        95
+      ]
+    ]
+  },
+  "fisier_model": "model_distilbert_s0.pt",
+  "marime_mb": 267.86,
+  "amprenta_sha256": "b5f4b8443ad8",
+  "reincarcat_identic": true,
+  "date": {
+    "brute": 5574,
+    "unice": 5160,
+    "conflicte_eliminate": 0,
+    "ant": 3612,
+    "ant_spam": 449,
+    "val": 774,
+    "val_spam": 97,
+    "test_neatins": 774,
+    "test_spam": 96
+  }
+}
